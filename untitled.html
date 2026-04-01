@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raja Aluminium & Fabrication | Expert Solutions</title>
+    <meta name="description" content="Sob dhoroner Aluminium, Glass ebong Steel Fabrication er biswasjogyo protisthan.">
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkblue: '#0A192F',
+                        blackbg: '#111111',
+                        silver: '#C0C0C0',
+                        lightsilver: '#F3F4F6'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <style>
+        .glass-nav {
+            background: rgba(10, 25, 47, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hero Image Transparent Fade Effect */
+        .image-mask {
+            -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+            mask-image: linear-gradient(to left, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+        }
+
+        @media (max-width: 768px) {
+            .image-mask {
+                -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+                mask-image: linear-gradient(to top, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+            }
+        }
+
+        /* Floating Animation */
+        .float-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* WhatsApp Pulse */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .wa-pulse {
+            animation: pulse-ring 2s infinite;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-lightsilver antialiased selection:bg-darkblue selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300 shadow-lg" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-white font-bold text-xl md:text-2xl tracking-wide flex items-center gap-2">
+                        <i class="fa-solid fa-layer-group text-silver"></i>
+                        RAJA <span class="text-silver font-normal hidden sm:inline">ALUMINIUM</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-white font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-gray-300 hover:text-white font-medium transition-colors">Amader Somporke</a>
+                    <a href="#services" class="text-gray-300 hover:text-white font-medium transition-colors">Service Somuho</a>
+                    <a href="#gallery" class="text-gray-300 hover:text-white font-medium transition-colors">Gallery</a>
+                    <a href="#contact" class="bg-silver text-darkblue px-5 py-2 rounded-md font-semibold hover:bg-white transition-all shadow-md">Jogajog Korun</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-darkblue border-t border-gray-800">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 mobile-link">Home</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 mobile-link">Amader Somporke</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 mobile-link">Service Somuho</a>
+                <a href="#gallery" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800 mobile-link">Gallery</a>
+                <a href="#contact" class="block px-3 py-2 mt-4 rounded-md text-base font-bold text-darkblue bg-silver hover:bg-white mobile-link">Jogajog Korun</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen bg-darkblue flex items-center pt-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Hero Text -->
+                <div class="text-center lg:text-left reveal active">
+                    <span class="inline-block py-1 px-3 rounded-full bg-white/10 text-silver font-semibold text-sm mb-6 border border-white/20">
+                        Top Quality Fabrication
+                    </span>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+                        Raja Aluminium <br/> <span class="text-silver">& Fabrication</span>
+                    </h1>
+                    <p class="text-gray-300 text-lg md:text-xl mb-10 max-w-2xl mx-auto lg:mx-0 font-light">
+                        Sob dhoroner Aluminium Window, Glass Partition, ebong Steel Fabrication er biswasjogyo protisthan. Bhalo quality r durable kajer jonno amader sathe jogajog korun.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="https://wa.me/916290691139?text=Hello,%20ami%20apnader%20aluminium%20o%20fabrication%20kajer%20bepare%20jante%20chai." target="_blank" class="bg-[#25D366] text-white px-8 py-4 rounded-md font-semibold text-lg hover:bg-green-600 transition-all shadow-lg flex items-center justify-center gap-2 transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i> WhatsApp-e Kotha Bolun
+                        </a>
+                        <a href="#services" class="bg-transparent border-2 border-silver text-silver px-8 py-4 rounded-md font-semibold text-lg hover:bg-silver hover:text-darkblue transition-all flex items-center justify-center gap-2 transform hover:-translate-y-1">
+                            Kaj Dekhun <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image (Blended Transparent Look) -->
+                <div class="relative w-full h-[400px] lg:h-[600px] reveal active float-anim">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=1000&auto=format&fit=crop" 
+                         alt="Modern Aluminium Glass House" 
+                         class="w-full h-full object-cover rounded-2xl image-mask shadow-2xl border-r-4 border-b-4 border-silver/30">
+                </div>
+            </div>
+        </div>
+        <!-- Background decorative elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-blue-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse"></div>
+        <div class="absolute bottom-20 right-10 w-72 h-72 bg-silver rounded-full mix-blend-multiply filter blur-3xl opacity-10"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="w-full lg:w-1/2 reveal">
+                    <div class="relative rounded-lg overflow-hidden shadow-2xl">
+                        <!-- Fabrication/Welding Image -->
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356f27?q=80&w=800&auto=format&fit=crop" alt="Fabrication Work" class="w-full h-auto object-cover hover:scale-105 transition-transform duration-700">
+                        <div class="absolute bottom-0 left-0 bg-darkblue text-white p-6 rounded-tr-3xl border-t-4 border-r-4 border-silver">
+                            <p class="font-bold text-3xl">10+</p>
+                            <p class="text-sm text-silver">Bochorer Ovyiggota</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2 reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold text-darkblue mb-4">Amader Somporke</h2>
+                    <div class="w-20 h-1 bg-silver mb-6"></div>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">
+                        <strong>Raja Aluminium & Fabrication</strong> e amra sob dhoroner modern aluminium window, glass partition, ebong heavy-duty steel fabrication er kaj khub jotno sohokare kori. 
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Amader prothom laksya holo customer der sothik dame bhalo quality r jinis dewa. Bari ba office er jekono interior ba exterior design er jonno amader skilled karigor ra sob somoy toiri.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-shield-halved text-darkblue text-2xl"></i>
+                            <span class="font-semibold text-gray-800">Durable Material</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-ruler-combined text-darkblue text-2xl"></i>
+                            <span class="font-semibold text-gray-800">Custom Design</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-medal text-darkblue text-2xl"></i>
+                            <span class="font-semibold text-gray-800">Premium Quality</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-clock text-darkblue text-2xl"></i>
+                            <span class="font-semibold text-gray-800">Somoymoto Kaj</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-lightsilver">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold text-darkblue mb-4">Amader Service Somuho</h2>
+                <div class="w-24 h-1 bg-silver mx-auto mb-6"></div>
+                <p class="text-gray-600 text-lg">Bari theke office, jekono jaygar jonno amader modern ebong majbut fabrication solution.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:-translate-y-3 transition-all duration-300 border-b-4 border-transparent hover:border-darkblue group reveal">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-darkblue transition-colors duration-300">
+                        <i class="fa-solid fa-border-all text-2xl text-darkblue group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Aluminium Window & Door</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Modern sliding window, casement door, ebong rust-proof aluminium frame er jotnojukto kaj.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:-translate-y-3 transition-all duration-300 border-b-4 border-transparent hover:border-darkblue group reveal">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-darkblue transition-colors duration-300">
+                        <i class="fa-solid fa-building text-2xl text-darkblue group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Glass Partition Work</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Office ba dokaner jonno toughened glass partition ebong structural glazing er bises kaj.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:-translate-y-3 transition-all duration-300 border-b-4 border-transparent hover:border-darkblue group reveal">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-darkblue transition-colors duration-300">
+                        <i class="fa-solid fa-torii-gate text-2xl text-darkblue group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Steel Gate & Railing</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Majbut SS (Stainless Steel) gate, sirir railing, ebong balcony r sundor design er kaj.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:-translate-y-3 transition-all duration-300 border-b-4 border-transparent hover:border-darkblue group reveal">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-darkblue transition-colors duration-300">
+                        <i class="fa-solid fa-pen-ruler text-2xl text-darkblue group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Custom Fabrication</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Apnar map o pochondo onujayi jekono dhoroner metal ba aluminium structure toiri kora hoy.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:-translate-y-3 transition-all duration-300 border-b-4 border-transparent hover:border-darkblue group reveal md:col-span-2 lg:col-span-1">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-darkblue transition-colors duration-300">
+                        <i class="fa-solid fa-screwdriver-wrench text-2xl text-darkblue group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Repair & Installation</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Purono window, gate ba glass fitting meramot o notun kore install korar subidha.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 bg-darkblue text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2 reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Keno Amader Theke Kaj Koraben?</h2>
+                    <div class="w-20 h-1 bg-silver mb-8"></div>
+                    <p class="text-gray-300 mb-8 text-lg">Amra sudhu structure banai na, biswas toiri kori. Amader sothik kaj o obhiggota amader onnoder theke alada kore.</p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-4 bg-white/10 p-4 rounded-lg hover:bg-white/20 transition-colors">
+                            <i class="fa-solid fa-circle-check text-silver text-xl"></i>
+                            <span class="font-medium">Premium Quality Material (Rust-proof)</span>
+                        </li>
+                        <li class="flex items-center gap-4 bg-white/10 p-4 rounded-lg hover:bg-white/20 transition-colors">
+                            <i class="fa-solid fa-circle-check text-silver text-xl"></i>
+                            <span class="font-medium">Sothik o Beparamukto Daam</span>
+                        </li>
+                        <li class="flex items-center gap-4 bg-white/10 p-4 rounded-lg hover:bg-white/20 transition-colors">
+                            <i class="fa-solid fa-circle-check text-silver text-xl"></i>
+                            <span class="font-medium">Kotha onujayi Somoymoto Kaj Ses</span>
+                        </li>
+                        <li class="flex items-center gap-4 bg-white/10 p-4 rounded-lg hover:bg-white/20 transition-colors">
+                            <i class="fa-solid fa-circle-check text-silver text-xl"></i>
+                            <span class="font-medium">Onek Bochorer Ovyiggo Karigor</span>
+                        </li>
+                        <li class="flex items-center gap-4 bg-white/10 p-4 rounded-lg hover:bg-white/20 transition-colors">
+                            <i class="fa-solid fa-circle-check text-silver text-xl"></i>
+                            <span class="font-medium">100% Customer Satisfaction Guaranteed</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full lg:w-1/2 reveal">
+                    <img src="https://images.unsplash.com/photo-1541888086925-920a0f607cda?q=80&w=800&auto=format&fit=crop" alt="Steel Structure Fabrication" class="rounded-xl shadow-2xl w-full h-96 object-cover border-4 border-silver/20">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold text-darkblue mb-4">Amader Kajer Gallery</h2>
+                <div class="w-24 h-1 bg-silver mx-auto mb-6"></div>
+                <p class="text-gray-600 text-lg">Amader toiri kora kichu sundor ebong modern project er chobi.</p>
+            </div>
+
+            <!-- Highly reliable specific Unsplash images for metal/glass/aluminium -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Gallery 1: Aluminium Windows -->
+                <div class="relative overflow-hidden rounded-lg group h-72 reveal cursor-pointer shadow-md">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop" alt="Modern Aluminium Windows" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkblue/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <h4 class="text-white font-semibold text-lg">Modern Aluminium Windows</h4>
+                    </div>
+                </div>
+                <!-- Gallery 2: Glass Partitions -->
+                <div class="relative overflow-hidden rounded-lg group h-72 reveal cursor-pointer shadow-md">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop" alt="Glass Office Partitions" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkblue/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <h4 class="text-white font-semibold text-lg">Office Glass Partitions</h4>
+                    </div>
+                </div>
+                <!-- Gallery 3: Metal Gates -->
+                <div class="relative overflow-hidden rounded-lg group h-72 reveal cursor-pointer shadow-md">
+                    <img src="https://images.unsplash.com/photo-1578593175005-5026b42b314d?q=80&w=800&auto=format&fit=crop" alt="Steel Gate" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkblue/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <h4 class="text-white font-semibold text-lg">Heavy Steel Gate</h4>
+                    </div>
+                </div>
+                <!-- Gallery 4: Balcony Railings -->
+                <div class="relative overflow-hidden rounded-lg group h-72 reveal cursor-pointer shadow-md">
+                    <img src="https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?q=80&w=800&auto=format&fit=crop" alt="Balcony Railing" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkblue/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <h4 class="text-white font-semibold text-lg">SS Balcony Railing</h4>
+                    </div>
+                </div>
+                <!-- Gallery 5: Fabrication Process -->
+                <div class="relative overflow-hidden rounded-lg group h-72 reveal cursor-pointer shadow-md">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=800&auto=format&fit=crop" alt="Welding Fabrication" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkblue/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <h4 class="text-white font-semibold text-lg">Structural Fabrication</h4>
+                    </div>
+                </div>
+                <!-- Gallery 6: Interior Doors -->
+                <div class="relative overflow-hidden rounded-lg group h-72 reveal cursor-pointer shadow-md">
+                    <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?q=80&w=800&auto=format&fit=crop" alt="Interior Aluminium Door" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkblue/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <h4 class="text-white font-semibold text-lg">Interior Doors & Fittings</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & CTA Section -->
+    <section id="contact" class="py-24 bg-lightsilver relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+            <h2 class="text-3xl md:text-5xl font-bold text-darkblue mb-6">Amader Sathe Jogajog Korun</h2>
+            <p class="text-gray-600 text-lg mb-10">Jekono aluminium, glass ba fabrication er kajer map ebong quotation er jonno amader call ba WhatsApp korun.</p>
+            
+            <div class="bg-white p-8 md:p-12 rounded-2xl shadow-xl border-t-4 border-darkblue">
+                <p class="text-sm font-semibold text-gray-500 uppercase tracking-widest mb-2">Direct Call Korun</p>
+                <a href="tel:+916290691139" class="text-4xl md:text-5xl font-bold text-darkblue hover:text-silver transition-colors block mb-8">
+                    +91 62906 91139
+                </a>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://wa.me/916290691139?text=Hello,%20ami%20apnader%20aluminium%20o%20fabrication%20kajer%20bepare%20jante%20chai." target="_blank" class="bg-[#25D366] text-white px-8 py-4 rounded-md font-semibold text-lg hover:bg-green-600 transition-all flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> WhatsApp-e Message Din
+                    </a>
+                    <a href="tel:+916290691139" class="bg-darkblue text-white px-8 py-4 rounded-md font-semibold text-lg hover:bg-blackbg transition-all flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-phone"></i> Ekhoni Call Korun
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blackbg text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-white font-bold text-2xl mb-4">Raja Aluminium & Fabrication</h3>
+            <p class="mb-6">Expert Solutions in Aluminium, Glass & Steel Fabrication.</p>
+            <div class="flex justify-center gap-6 mb-8">
+                <span class="flex items-center gap-2"><i class="fa-solid fa-phone text-silver"></i> +91 62906 91139</span>
+                <span class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-silver"></i> Best Local Service</span>
+            </div>
+            <div class="w-full h-px bg-gray-800 mb-8"></div>
+            <p class="text-sm">&copy; <span id="year"></span> Raja Aluminium & Fabrication. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/916290691139?text=Hello,%20ami%20apnader%20aluminium%20o%20fabrication%20kajer%20bepare%20jante%20chai." 
+       target="_blank" 
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:bg-green-600 transition-colors wa-pulse group">
+        <i class="fa-brands fa-whatsapp"></i>
+        <!-- Tooltip -->
+        <span class="absolute right-full mr-4 bg-white text-gray-800 text-sm font-semibold px-3 py-1 rounded shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap">
+            Kotha Bolun!
+        </span>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Set Current Year in Footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-2');
+                navbar.classList.remove('py-4');
+            } else {
+                navbar.classList.add('py-4');
+                navbar.classList.remove('py-2');
+            }
+        });
+
+        // Scroll Reveal Animation (Intersection Observer)
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); 
+                }
+            });
+        };
+
+        const revealOptions = {
+            threshold: 0.1, 
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const revealObserver = new IntersectionObserver(revealCallback, revealOptions);
+
+        revealElements.forEach(el => {
+            revealObserver.observe(el);
+        });
+    </script>
+</body>
+</html>
+
+
